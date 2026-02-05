@@ -58,9 +58,11 @@ Build a system that:
 
   * Searches repositories
   * Fetches star counts and repository metadata
+
 * **OpenWeather API**
 
   * Fetches real-time weather data by city
+
 * **LLM Provider (Groq)**
 
   * Used for planning and verification
@@ -88,6 +90,15 @@ ai_ops_assistant/
 
 ---
 
+## Cloning the Repository
+
+```bash
+git clone https://github.com/<your-username>/ai_ops_assistant.git
+cd ai_ops_assistant
+```
+
+---
+
 ## Environment Configuration
 
 The project uses a `.env` file for configuration.
@@ -101,6 +112,17 @@ GITHUB_TOKEN=
 OPENWEATHER_API_KEY=
 ```
 
+### Creating API Keys
+
+* **Groq API Key**
+  [https://console.groq.com/home](https://console.groq.com/home)
+
+* **OpenWeather API Key**
+  [https://openweathermap.org/](https://openweathermap.org/)
+
+* **GitHub Personal Access Token**
+  [https://github.com/settings/personal-access-tokens](https://github.com/settings/personal-access-tokens)
+
 ---
 
 ## Running the Project Locally
@@ -113,10 +135,7 @@ pip install -r requirements.txt
 
 ### 2. Update environment variables
 
-Open the `.env` file in directory and add valid API keys after equals by creating some api keys from 
-1)For groq_api ->https://console.groq.com/home.
-2)For open weather->https://openweathermap.org/
-3)For open weather->https://github.com/settings/personal-access-tokens
+Open the `.env` file in the project directory and add valid API keys after the equals sign.
 
 ### 3. Start the server
 
