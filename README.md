@@ -93,7 +93,7 @@ ai_ops_assistant/
 ## Cloning the Repository
 
 ```bash
-git clone https://github.com/<your-username>/ai_ops_assistant.git
+git clone https://github.com/Pratham703/ai_ops_assistant.git
 cd ai_ops_assistant
 ```
 
