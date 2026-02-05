@@ -1,7 +1,4 @@
-Below is a **clean, final, evaluator-ready README**.
-No emojis, no `.env.example`, and aligned exactly with your current setup.
 
-You can copy–paste this as `README.md`.
 
 ---
 
